@@ -1,6 +1,7 @@
 # Home
 * [Home](https://github.com/AxeApps/ResourceTweaks/wiki)  
-* [Commands](https://github.com/AxeApps/ResourceTweaks/wiki/Commands)
+* [Commands](https://github.com/AxeApps/ResourceTweaks/wiki/Commands)  
+* [Generating Pack](https://github.com/AxeApps/ResourceTweaks/wiki/Commands#regenerating-resourcepack)
 
 # Tooltips
 * [Creating]()  
